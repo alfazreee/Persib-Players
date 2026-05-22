@@ -1,0 +1,10 @@
+[
+  { "nama": "Marc Klok", "posisi": "Gelandang", "imageId": "marc_klok" },
+  { "nama": "Teja Paku Alam", "posisi": "Penjaga Gawang", "imageId": "teja_paku_alam" },
+  { "nama": "Febri Hariyadi", "posisi": "Sayap", "imageId": "febri_hariyadi" },
+  { "nama": "Robi Darwis", "posisi": "Gelandang", "imageId": "robi_darwis" },
+  { "nama": "Beckham Putra", "posisi": "Gelandang", "imageId": "beckham_putra" },
+  { "nama": "Saddil Ramdani", "posisi": "Sayap", "imageId": "saddil_ramdani" },
+  { "nama": "Kakang Rudianto", "posisi": "Bek", "imageId": "kakang_rudianto" },
+  { "nama": "Achmad Jufriyanto", "posisi": "Bek", "imageId": "achmad_jufriyanto" }
+]
